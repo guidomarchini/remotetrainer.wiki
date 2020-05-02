@@ -34,6 +34,10 @@ Tambien se puede ver una carpeta commons, en donde se agregan los componentes co
 ### Static
 Contenido estatico del proyecto. Aca se puede encontrar lo que se necesite agregar en HTML como css y js.
 
+Por ultimo tenemos las clases necesarias para que Spring funcione. Estas son:
+* RemoteTrainerApplication: Con esto levanta la App en localhost.
+* RemoteTrainerConfiguration: La podemos utilizar para ejecutar cualquier cosa una vez levantada la aplicacion (ejemplo, crear datos en la base de datos)
+* RemoteTrainerAdvice: Se encarga del mapeo de excepciones a status codes.
 
 ## Estructura del proyecto
 ![project](https://github.com/guidomarchini/remotetrainer/blob/dev/gitfiles/project-structure.png?raw=true)
