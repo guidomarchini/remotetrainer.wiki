@@ -133,4 +133,4 @@ La pantalla tiene una barra de busqueda.
 Como fue mencionado en la creacion, no pueden haber dos seguimientos para un mismo ejercicio.
 
 
-[usecases](https://github.com/guidomarchini/remotetrainer/blob/dev/gitfiles/Use%20Cases.jpg?raw=true)
+![Use cases](https://github.com/guidomarchini/remotetrainer/blob/dev/gitfiles/Use%20Cases.jpg?raw=true)
