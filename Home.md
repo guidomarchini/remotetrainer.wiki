@@ -13,6 +13,7 @@ Ante la necesidad de tener dichos puntos centralizados y organizados, se present
 La aplicación tiene las siguientes secciones principales:
 - Ejercicio
 - Seguimiento o progreso de ejercicios / peso
+- Bloques de ejercicio
 - Rutina
 
 ## Whishlist
@@ -49,7 +50,9 @@ Nombre: Flexiones de brazo
 Descripcion: Pies y manos apoyados en el piso, empujo el suelo, manteniendo siempre una buena postura abdominal.
 Link: <algun link de youtube>
 
-A partir de eso, el entrenador puede armar rutinas de ejercicios, las cuales estan compuestas por bloques de ejercicio. Un bloque de ejercicio consta de:
+A partir de eso, el entrenador puede armar rutinas de ejercicios. Previamente hablemos un poco de los bloques de ejercicio, que pueden ser creados individualmente:
+
+Un bloque de ejercicio consta de:
 * Una descripcion
 * Una serie de ejercicios (ejercicio y repeticion)
 
@@ -57,11 +60,16 @@ Por ejemplo:
 Descripcion: Bloques de 30 segundos. Repetir durante 5 minutos. El tiempo que sobre de las series, se descansa.
 Ejercicio: Flexiones de brazo, 10.
 
+A veces usamos las mismas rutinas para algo en particular. Por ejemplo: Entradas en calor, ejercicios de fuerza, de estabilidad, etc. Es por esto que hay una seccion especifica para estos casos que sabemos que vamos a usar en mas de una rutina.
+
+Las rutinas, entonces, van a constar de varios bloques de ejercicios. Esto esta pensado en la estructura del entrenamiento funcional: Un bloque de 4 minutos, en donde se hacen ejercicios en cierta cantidad de tiempo por otra de descanso. Una vez finalizado el bloque de ejercicio hay un descanso, otro bloque, y asi sucesivamente.
+
 Cuando el entrenador termina de armar la rutina, se la puede exportar en un .json y enviarsela a sus clientes.
 
 ## Como cliente
 Uno puede importar un archivo que le pase un profesor. Esto le va a cargar los ejercicios y las rutinas para que esten disponibles para ver desde su aplicacion.
 Luego, uno puede realizar un seguimiento de progresos, como por ejemplo:
 Flexiones de brazo
+Fecha.     Cantidad
 2020/01/01 10
 2020/01/03 12
