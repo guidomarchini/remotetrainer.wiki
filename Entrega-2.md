@@ -45,7 +45,7 @@ Se Hizo un fuerte trabajo sobre los tests.
 * Abstraccion de RepositoryTests. Ahora solo se tienen que definir metodos personalizados.
 * Abstraccion de ServiceTests. Ahora solo se tienen que definir metodos personalizados.
 * Agregados tests de UI para las paginas de Home y de Exercises.
-* Agregados tests de integracion usando RestAssured.
+* Agregados tests de E2E usando RestAssured.
 
 Covertura de tests:
 ![coverage](https://github.com/guidomarchini/remotetrainer/blob/dev/gitfiles/delivery2/test%20coverage.png?raw=true)
