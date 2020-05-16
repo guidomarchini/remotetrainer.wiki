@@ -107,6 +107,7 @@ Los seguimientos son utiles para ver el progreso de uno mismo. En esta seccion s
 #### Creacion
 1. El cliente hace click en "Seguir un nuevo ejercicio".
 2. Se abrira una ventana la cual tendra un dropdown con los ejercicios que aun no tienen seguimiento.
+* El dropdown reconoce los inputs del teclado, por lo cual se puede comenzar a tipear para un rapido acceso al ejercicio.
 3. Al hacer click en "Crear", la pantalla se refresca, mostrando el seguimiento en la lista.
 
 #### Presentacion
