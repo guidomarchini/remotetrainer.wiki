@@ -4,6 +4,10 @@
 
 Un entrenador entra a la aplicacion. Lo primero que hara sera interactuar con la UI de ejercicios. Para ello, el entrenador va a hacer click en el boton de Ejercicios, hallado en la barra de navegacion en la parte superior de la pantalla.
 
+
+***
+
+
 ### Ejercicios
 En esta seccion, el entrenador va a tener su glosario de ejercicios, los cuales utilizara mas adelante.
 
@@ -34,6 +38,10 @@ La pantalla tiene una barra de busqueda.
 No se pueden crear dos ejercicios con el mismo nombre.
 
 Una vez creados los ejercicios, el entrenador prosigue a la pantalla de Bloques de Ejercicio (aunque se puede saltear esta parte). Se puede acceder a ella desde la barra de navegacion.
+
+
+***
+
 
 ### Bloques de ejercicio
 En esta seccion, el entrenador podra definir bloques de ejercicios que van a ser utilizados repetidas veces. Por ejemplo, entradas en calor, ejercicios de fuerza, de estabilidad, etc.
@@ -72,6 +80,10 @@ La pantalla tiene una barra de busqueda.
 No se pueden crear dos Bloques de ejercicios con el mismo nombre.
 
 Una vez creados los bloques de entrenamiento comunes, el entrenador procede a la pantalla de Rutinas, la cual se halla en la barra de navegacion.
+
+
+***
+
 
 ### Rutinas
 Al hacer click en la barra de navegacion "Rutinas", se lleva al usuario a la pagina de Rutinas. Ahi puede ver las rutinas de la semana corriente, comenzando desde su correspondiente Lunes.
@@ -116,8 +128,31 @@ El usuario despliega una rutina y hace click en "Eliminar". Se despliega un moda
 
 Una vez creadas las rutinas, el ultimo paso en la aplicacion es el de exportarlas. Para ello, accede a la seccion de Exportar Rutinas desde la barra de navegacion.
 
-### Exportar Rutinas
-// TODO("work in progress")
+
+***
+
+
+### Exportar
+El usuario puede exportar el contenido que tiene, para luego pasarselo a otra persona.
+
+El usuario entra en la pagina de Exportar. Esta contiene tres secciones distintas:
+* Ejercicios
+* Bloques de ejercicio
+* Rutinas
+
+Al hacer click en una seccion, se despliega todo el contenido que el usuario tenga en dicha seccion.
+
+* El usuario hace click en "Ejercicios". Se despliegan todos los ejercicios que el usuario tiene creado, junto a una barra de busqueda similar a la de la pagina "Ejercicios".
+* El usuario hace click en "Bloques de ejercicio". Se despliegan todos los bloques de ejercicio nombrados, junto a una barra de busqueda similar a la de la pagina "Bloques".
+* El usuario hace click en "Rutinas". Se despliegan todas las rutinas, ordenadas por fecha en orden descendente.
+
+Cada contenido esta precedido por un checkbox. Al hacer click tanto en el mismo como en el nombre del contenido, el checkbox se tilda/destilda.
+
+Al hacer click en el boton "Exportar contenido", se abre una ventana de guardado de archivo.
+
+
+***
+
 
 Ahora el entrenador puede pasarle este archivo a su cliente para que pueda traerse todo el contenido que le envia.
 
@@ -125,17 +160,33 @@ Ahora el entrenador puede pasarle este archivo a su cliente para que pueda traer
 
 El cliente recibe este archivo e ingresa en la aplicacion. Lo que tiene que hacer es importar dicho archivo, y lo hara en la seccion de Importar, encontrada en la barra de navegacion.
 
-### Importar Rutinas
-// TODO("work in progress")
 
-Esta importacion implica no solo exportar rutinas. Ya vimos todo lo que se necesita para crearlas, asi que este proceso crea:
+***
+
+
+### Importar
+
+Con el archivo generado en la exportacion, otro usuario puede copiarse el contenido seleccionado.
+
+El usuario hace click en la seccion de Importar, lo cual lo lleva a una pagina que contiene un input, con el cual el usuario puede subir el archivo generado en el punto anterior.
+
+Hace click en "Importar". Un toast aparece en la parte inferior derecha, mostrando el mensaje "Datos importados".
+
+Todo el contenido seleccionado en el punto anterior puede encontrarse ahora en la aplicacion, teniendo en cuenta lo siguiente:
+
+* Los ejercicios cuyo nombre es igual a otro ejercicio existinte son ignorados.
+* Los bloques de ejercicio cuyo nombre es igual a otro bloque de ejercicio existente son ignorados.
+
+Esta importacion implica no solo importar rutinas. Ya vimos todo lo que se necesita para crearlas, asi que este proceso crea:
 * Ejercicios
 * Bloques de ejercicio
 * Rutinas
 
-Cabe destacar que tanto los Bloques de ejercicio como los Ejercicios no pueden tener nombres duplicados, asi que en caso de haber conflictos, estos tendran que ser resueltos para lograr concretar la operacion.
-
 Una vez lograda la importacion, el usuario podra ver todos los ejercicios, bloques de ejercicios y rutinas que su entrenador le compartio.
+
+
+***
+
 
 Adicionalmente, el usuario puede estar interesado en tener un registro de sus ejercicios, por lo cual ira a la pantalla de Seguimientos, ubicada en la barra de navegacion.
 
